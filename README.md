@@ -91,3 +91,11 @@ Not tested: a real Android phone, real-world frame rate, how the sound actually 
 - Removing a deprecation warning from the Three.js file broke its first statement; repaired.
 - The sound button covered the swipe hint on narrow screens.
 - A waterfall floated above its cliff.
+## Project Status
+
+- Frontend: 3D game implementation completed.
+- Backend: Node.js, Express.js and SQLite integration.
+- Authentication: Registration and login APIs.
+- Game Data: Score submission and leaderboard APIs.
+- Version Control: Git and GitHub.
+- Development Workflow: Feature branch and Pull Request.
